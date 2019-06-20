@@ -133,7 +133,7 @@ public class ChaosController {
 保存文件后，通过上面 `使用方式` 部分的命令来调用，也可以将其进行 Base64 编码，通过指定 `script-content` 参数来指定编码后的内容。
 
 ## 效果
-###未执行实验之前页面：
+### 未执行实验之前页面：
 ![demo 页面](https://user-images.githubusercontent.com/3992234/59833022-c494fb00-9377-11e9-8d14-e3ad31b0acea.png)
 
 ### 执行实验之后页面：
