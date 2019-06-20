@@ -140,3 +140,6 @@ public class ChaosController {
 ![demo 页面-演练后](https://user-images.githubusercontent.com/3992234/59833094-ee4e2200-9377-11e9-9b24-41f5f30053e0.png)
 
 
+# 问题排查
+Java 实验场景的日志在 进程用户下 logs/chaosblade/chaosblade.log 中。执行脚本成功，但不生效，原因可能是脚本编译错误（因为脚本编译方法调用时触发，所以下发脚本，不会进行编译），可查看此日志进行排查。
+
